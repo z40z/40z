@@ -1,0 +1,78 @@
+/graphql
+/api/graphql
+/v1/graphql
+/v2/graphql
+/graphiql
+/api/graphiql
+/gql
+/api/gql
+/graphql.php
+/graphql.js
+/graph
+/api/graph
+
+# Hasura
+/v1/graphql
+/api/v1/graphql
+/hasura/graphql
+
+# Apollo Server
+/apollo/graphql
+/server/graphql
+
+# Graphene (Python)
+/graphene/graphql
+
+# GraphQL Yoga
+/yoga/graphql
+
+# Ruby GraphQL
+/graphql/graphql
+
+# WordPress (WPGraphQL)
+/index.php?graphql
+/graphql-php
+/graphql-proxy
+
+# Laravel
+/graphql/api
+
+/admin/graphql
+/internal/graphql
+/backend/graphql
+/service/graphql
+/core/graphql
+/data/graphql
+/public/graphql
+/private/graphql
+/app/graphql
+/src/graphql
+
+/v1/api/graphql
+/v2/api/graphql
+/v3/api/graphql
+/api/v1/gql
+/api/v2/gql
+/rest/graphql
+
+/graphql/console
+/graphql/explorer
+/graphql/playground
+/graphql/dev
+/graphql/test
+/graphql/debug
+/graphql/beta
+/graphql/staging
+/graphql/prod
+
+/gq
+/gapi
+/gapi/graphql
+/ql
+/query
+/api/query
+
+/?graphql
+/?query=
+/api?graphql
+/graphql?query={__typename}
